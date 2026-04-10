@@ -1,0 +1,78 @@
+[
+  {
+    "type": "Section",
+    "name": "puck_controls",
+    "label": "Puck",
+    "description": "Controls for the JavaScript-generated puck primitive"
+  },
+  {
+    "name": "puck_radius",
+    "type": "Slider",
+    "description": "Radius of the helper-generated puck",
+    "range": "2,14",
+    "defaultValue": "7"
+  },
+  {
+    "name": "puck_height",
+    "type": "Slider",
+    "description": "Height of the helper-generated puck",
+    "range": "2,20",
+    "defaultValue": "8"
+  },
+  {
+    "type": "Section",
+    "name": "lug_controls",
+    "label": "Lug",
+    "description": "Optional JavaScript-generated lug placed beside the puck"
+  },
+  {
+    "name": "show_lug",
+    "type": "Checkbox",
+    "description": "Include the helper-generated lug",
+    "defaultValue": true
+  },
+  {
+    "name": "lug_width",
+    "type": "Slider",
+    "description": "Width of the lug body",
+    "range": "4,20",
+    "defaultValue": "12",
+    "visibleWhen": {
+      "field": "show_lug",
+      "operator": "truthy"
+    }
+  },
+  {
+    "name": "lug_depth",
+    "type": "Slider",
+    "description": "Depth of the lug body",
+    "range": "3,14",
+    "defaultValue": "7",
+    "visibleWhen": {
+      "field": "show_lug",
+      "operator": "truthy"
+    }
+  },
+  {
+    "name": "lug_height",
+    "type": "Slider",
+    "description": "Height of the lug body",
+    "range": "2,12",
+    "defaultValue": "4",
+    "visibleWhen": {
+      "field": "show_lug",
+      "operator": "truthy"
+    }
+  },
+  {
+    "name": "lug_spacing",
+    "type": "Slider",
+    "description": "Offset between the puck and the lug",
+    "range": "6,28",
+    "defaultValue": "15",
+    "visibleWhen": {
+      "field": "show_lug",
+      "operator": "truthy"
+    }
+  }
+]

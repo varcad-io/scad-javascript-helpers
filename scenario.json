@@ -2,5 +2,5 @@
   "title": "OpenSCAD + JavaScript Helpers",
   "entryPath": "/index.scad",
   "linkedLibraries": ["JSCAD Modeling"],
-  "features": ["openscad", "javascript-interop", "index-scad", "local-modules"]
+  "features": ["openscad", "javascript-interop", "index-scad", "local-modules", "widgets"]
 }
